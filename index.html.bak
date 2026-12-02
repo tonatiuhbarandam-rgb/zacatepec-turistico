@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zacatepec, Morelos | Proyecto Turístico</title>
+<style>
+:root{--v:#1b5e20;--vc:#4caf50;--d:#fbc02d;--o:#1a1a1a;--c:#f4f7f5}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',system-ui,sans-serif}
+html{scroll-behavior:smooth}
+body{background:var(--c);color:var(--o);line-height:1.6}
+header{background:linear-gradient(135deg,var(--v),#0d3b12);color:#fff;text-align:center;padding:2rem 1.2rem 3rem}
+.logos{display:flex;gap:.8rem;justify-content:center;align-items:center;background:#fff;border-radius:12px;padding:.6rem 1rem;width:fit-content;margin:0 auto 1.5rem}
+.logos img{height:56px;width:auto}
+.badge{background:var(--d);color:var(--o);padding:.3rem .8rem;border-radius:20px;font-weight:700;font-size:.85rem;display:inline-block;margin-bottom:1rem}
+header h1{font-size:2rem;margin-bottom:.5rem}
+header p{max-width:620px;margin:0 auto 1.5rem;opacity:.92}
+.btn{background:var(--d);color:var(--o);padding:.8rem 1.6rem;text-decoration:none;font-weight:700;border-radius:8px;display:inline-block}
+nav{position:sticky;top:0;background:#fff;box-shadow:0 2px 8px #0002;display:flex;overflow-x:auto;z-index:9}
+nav a{padding:.8rem 1rem;color:var(--v);text-decoration:none;font-weight:600;white-space:nowrap;font-size:.92rem}
+section{padding:2.8rem 1.2rem;border-bottom:1px solid #dfe7e1}
+section:nth-of-type(even){background:#fff}
+.in{max-width:1000px;margin:0 auto}
+.etq{display:block;text-align:center;color:var(--vc);font-weight:800;letter-spacing:.12em;font-size:.8rem;margin-bottom:.2rem}
+h2{color:var(--v);text-align:center;margin-bottom:.4rem;font-size:1.7rem}
+.sub{text-align:center;color:#555;max-width:620px;margin:0 auto 1.6rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.card{background:#fff;border-radius:12px;padding:1.2rem;box-shadow:0 4px 12px #0001;border-top:5px solid var(--vc)}
+section:nth-of-type(even) .card{background:var(--c)}
+.card h3{color:var(--v);margin-bottom:.3rem;font-size:1.05rem}
+.meta{font-size:.82rem;color:#666;font-weight:700;margin-bottom:.5rem}
+.card ul{padding-left:1.1rem;font-size:.92rem;margin-top:.4rem}
+.filtros{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-bottom:1.2rem}
+.filtros button{border:2px solid var(--v);background:#fff;color:var(--v);padding:.4rem 1rem;border-radius:20px;font-weight:700;cursor:pointer}
+.filtros button.on{background:var(--v);color:#fff}
+.datos{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.8rem;margin-bottom:1.2rem}
+.dato{background:#e8f5e9;border-radius:10px;padding:1rem;text-align:center}
+.dato b{display:block;font-size:1.4rem;color:var(--v)}
+.dato span{font-size:.85rem}
+.linea{border-left:4px solid var(--vc);margin-left:.6rem;padding-left:1.2rem}
+.hito{position:relative;margin-bottom:1.3rem}
+.hito::before{content:"";position:absolute;left:-1.75rem;top:.45rem;width:14px;height:14px;background:var(--d);border:3px solid var(--v);border-radius:50%}
+.hito b{color:var(--v);font-size:1.15rem}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+td{padding:.55rem;border-bottom:1px solid #e3e3e3;vertical-align:top}
+td:first-child{font-weight:700;color:var(--v);white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
+.tag{background:#e8f5e9;color:var(--v);padding:.4rem .8rem;border-radius:6px;font-size:.88rem;font-weight:600}
+footer{background:var(--o);color:#fff;text-align:center;padding:2.5rem 1.2rem}
+footer img{height:60px;background:#fff;border-radius:8px;padding:4px;margin-bottom:1rem}
+footer h3{color:var(--d);margin-bottom:.3rem}
+footer .carrera{color:#ccc;margin-bottom:1.2rem}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logos">
+<img src="logo-uaem.png" alt="UAEM" onerror="this.remove()">
+<img src="logo-turismo.png" alt="Escuela de Turismo" onerror="this.remove()">
+</div>
+<span class="badge">Zacatepec, Morelos</span>
+<h1>¡Bienvenidos a la Selva Cañera!</h1>
+<p>Un proyecto turístico que une el fútbol, la tradición cañera y la gastronomía del sur de Morelos.</p>
+<a href="#experiencias" class="btn">Ver experiencias</a>
+</header>
+
+<nav>
+<a href="#municipio">Municipio</a><a href="#historia">Historia</a><a href="#tradiciones">Tradiciones</a><a href="#atractivos">Atractivos</a><a href="#experiencias">Experiencias</a><a href="#servicios">Servicios</a><a href="#sostenible">Sostenibilidad</a>
+</nav>
+
+<section id="municipio"><div class="in">
+<span class="etq">01 · CONOCE</span><h2>El municipio</h2>
+<p class="sub">Zacatepec está en la región de los valles, al sur de Morelos. Es el municipio más pequeño del estado.</p>
+<div class="datos">
+<div class="dato"><b>28.5 km²</b><span>Superficie</span></div>
+<div class="dato"><b>36,094</b><span>Habitantes (Censo 2020)</span></div>
+<div class="dato"><b>Caña</b><span>Principal cultivo</span></div>
+<div class="dato"><b>20–25 °C</b><span>Temperatura media anual</span></div>
+</div>
+<div class="grid">
+<div class="card"><h3>🌤️ Clima</h3><p>Tropical subhúmedo: lluvias de mayo a octubre y temporada seca de noviembre a abril.</p></div>
+<div class="card"><h3>🌾 Paisaje</h3><p>Campos de caña y maíz, colinas con vistas panorámicas y el río Apatlaco cruzando el valle.</p></div>
+<div class="card"><h3>💼 Economía</h3><p>Comercio y servicios son las actividades principales, junto con la agricultura y la industria azucarera.</p></div>
+</div>
+</div></section>
+
+<section id="historia"><div class="in">
+<span class="etq">02 · MEMORIA</span><h2>Historia del municipio</h2>
+<p class="sub">De Tetelpa prehispánico al municipio azucarero de hoy.</p>
+<div class="linea">
+<div class="hito"><b>1438</b><p>Primeros registros de Tetelpa, centro administrativo tributario de Cuauhnahuac en tiempos de la cultura tlahuica.</p></div>
+<div class="hito"><b>1538</b><p>Se construye San Esteban Tetelpan, hoy capilla, y de ahí el nombre Tetelpa por su interculturalidad.</p></div>
+<div class="hito"><b>1690</b><p>Comienza la producción de caña de azúcar, que se vuelve una de las principales actividades de la región.</p></div>
+<div class="hito"><b>1934–1938</b><p>José Rufino Bustamante Aragón es gobernador de Morelos.</p></div>
+<div class="hito"><b>1938</b><p>El presidente Lázaro Cárdenas del Río inaugura el ingenio azucarero en Zacatepec.</p></div>
+<div class="hito"><b>25 de diciembre de 1938</b><p>Se crea el municipio de Zacatepec por decreto del gobernador Elpidio Perdomo.</p></div>
+<div class="hito"><b>1991</b><p>El ingenio entra en quiebra y afecta la economía del municipio.</p></div>
+<div class="hito"><b>Actualidad</b><p>Sigue siendo productor de caña y ha diversificado su economía con pequeñas industrias y comercio.</p></div>
+</div>
+</div></section>
+
+<section id="tradiciones"><div class="in">
+<span class="etq">03 · CULTURA VIVA</span><h2>Tradiciones y fiestas</h2>
+<p class="sub">Celebraciones del municipio durante el año.</p>
+<table>
+<tr><td>Marzo o abril</td><td>Semana Santa, con representaciones de la Pasión y procesiones</td></tr>
+<tr><td>3 de mayo</td><td>Celebración a la Santa Cruz (Col. Plan de Ayala)</td></tr>
+<tr><td>25 de julio</td><td>Fiesta a Santiago Apóstol, santo patrón de Zacatepec</td></tr>
+<tr><td>16 de septiembre</td><td>Representación de la Toma de la Alhóndiga (Tetelpa)</td></tr>
+<tr><td>27 de septiembre</td><td>Festividad por la culminación de la Guerra de Independencia (Galeana)</td></tr>
+<tr><td>8 de diciembre</td><td>Fiesta a la Virgen de la Concepción (Tetelpa)</td></tr>
+<tr><td>26 de diciembre</td><td>Fiesta patronal a San Esteban (Tetelpa)</td></tr>
+</table>
+</div></section>
+
+<section id="atractivos"><div class="in">
+<span class="etq">04 · LUGARES</span><h2>Atractivos del municipio</h2>
+<p class="sub">Sitios que puedes visitar y que forman parte del inventario turístico.</p>
+<div class="grid">
+<div class="card"><h3>🌿 Naturales</h3><ul><li>Cerro de la Tortuga (ANP)</li><li>Río Apatlaco</li><li>Río Amacuzac</li><li>Sierra Santa Catarina</li></ul></div>
+<div class="card"><h3>🏛️ Museos y patrimonio</h3><ul><li>Museo de la Caña de Azúcar</li><li>Museo Comunitario San Esteban Tetelpan</li><li>Ex hacienda de San Nicolás Obispo</li><li>Parroquia de Santiago Apóstol</li></ul></div>
+<div class="card"><h3>🏭 Industria y plaza</h3><ul><li>Ingenio Emiliano Zapata</li><li>Jardín Miguel Hidalgo</li><li>Mercado Lázaro Cárdenas</li></ul></div>
+<div class="card"><h3>🏊 Recreación</h3><ul><li>Balneario Iguazú</li><li>Balneario Real de San Nicolás</li><li>Estadio Agustín “Coruco” Díaz</li><li>Unidad Deportiva Benito Juárez</li></ul></div>
+</div>
+</div></section>
+
+<section id="experiencias"><div class="in">
+<span class="etq">05 · NUESTRO PROYECTO</span><h2>Experiencias turísticas</h2>
+<p class="sub">Producto principal: el tour por el Estadio Agustín “Coruco” Díaz, complementado con experiencias del territorio.</p>
+<div class="filtros" id="f">
+<button class="on" data-c="todas">Todas</button>
+<button data-c="deporte">⚽ Deporte</button>
+<button data-c="gastro">🌮 Gastronomía</button>
+<button data-c="cultura">🏛️ Cultura</button>
+<button data-c="naturaleza">🌿 Naturaleza</button>
+<button data-c="innovacion">💡 Innovación y bienestar</button>
+</div>
+<div class="grid">
+<div class="card" data-c="deporte"><h3>🏟️ Estructura de la Selva Cañera</h3><div class="meta">1–2 horas · Familiar</div><p>Recorre el estadio y conoce lugares nunca antes vistos.</p><ul><li>Túnel a la cancha y vestidores</li><li>Arquitectura y diseño</li><li>Tienda de souvenirs</li></ul></div>
+<div class="card" data-c="deporte cultura"><h3>⚽ Historia del fútbol morelense</h3><div class="meta">1–2 horas · Aficionados y turistas culturales</div><p>Escucha anécdotas y momentos que han marcado generaciones.</p></div>
+<div class="card" data-c="deporte"><h3>🤝 Meet &amp; Greet Atlante F.C.</h3><div class="meta">Evento especial · Una o más personas</div><p>Convive con los jugadores y llévate la foto del recuerdo.</p></div>
+<div class="card" data-c="deporte naturaleza"><h3>♻️ Reciclaje y conciencia deportiva</h3><div class="meta">1.5 horas · Familias y estudiantes</div><p>Aprende sobre riego eficiente y reciclaje en un recinto deportivo.</p></div>
+<div class="card" data-c="gastro"><h3>🌮 Gastronomía afuera del estadio</h3><div class="meta">40 min – 1 hora · Familiar</div><p>Cecina, longaniza, tlacoyos, tamales de ceniza y pozole verde en fondas y puestos locales.</p></div>
+<div class="card" data-c="gastro"><h3>🥬 Gastronomía Km 0</h3><div class="meta">1 hora · Comensales conscientes</div><p>Ruta por fondas y el Mercado Lázaro Cárdenas con ingredientes de campesinos del valle.</p></div>
+<div class="card" data-c="cultura"><h3>🏛️ Guardianes del legado en Tetelpa</h3><div class="meta">1.5 horas · Culturales</div><p>Visita guiada por habitantes a la Capilla de San Esteban y su Museo Comunitario.</p></div>
+<div class="card" data-c="cultura"><h3>🏭 Paisaje cañero y el ingenio</h3><div class="meta">1 hora · Estudiantes y fotógrafos</div><p>Visita interpretativa al Ingenio Emiliano Zapata y su transición hacia procesos más limpios.</p></div>
+<div class="card" data-c="naturaleza"><h3>🐢 Cerro de la Tortuga</h3><div class="meta">3 horas · Senderistas</div><p>Caminata consciente en el ANP y saberes sobre flora medicinal: cuachalalate, copal y muicle.</p></div>
+<div class="card" data-c="naturaleza cultura"><h3>🌾 Ruta del Dulce Cañaveral</h3><div class="meta">2 horas · Familias</div><p>Camina entre campos de caña y prueba jugo recién exprimido.</p></div>
+<div class="card" data-c="cultura"><h3>🎭 Teatro popular en Tetelpa</h3><div class="meta">2 horas · 16 de septiembre · Viajeros éticos y familias</div><p>Asiste con respeto a la escenificación comunitaria de la Toma de la Alhóndiga, organizada por los propios vecinos.</p></div>
+<div class="card" data-c="gastro cultura"><h3>🫓 Sabores de la Milpa en Galeana</h3><div class="meta">2.5 horas · Amantes de la gastronomía</div><p>Talleres de cocina artesanal con cocineras locales: tlacoyos, pozole verde, cecina y nopales.</p></div>
+<div class="card" data-c="cultura naturaleza innovacion"><h3>🎶 Sanación y rutas bio-sonoras</h3><div class="meta">4 horas · Tetelpa y Cerro de la Tortuga</div><p>Baños de sonido con músicos de la Danza de los Tecuanes y saberes de médicas tradicionales.</p></div>
+<div class="card" data-c="naturaleza innovacion"><h3>🧪 Caña Bio-Tech</h3><div class="meta">3.5 horas · Campo experimental y ejido cañero</div><p>Del residuo de la caña a biomateriales: elabora tu propio kit de bioplástico biodegradable.</p></div>
+<div class="card" data-c="deporte innovacion"><h3>🎮 Coruco 360°</h3><div class="meta">2.5 horas · Estadio Agustín “Coruco” Díaz</div><p>Fan-zone inclusiva, gamer y eco-sport, con plogging verde y espacios 100% accesibles.</p></div>
+<div class="card" data-c="cultura naturaleza gastro"><h3>🐌 Zacatepec sin prisa</h3><div class="meta">Medio día o día completo · Turismo lento</div><p>Ingenio Emiliano Zapata, Cerro de la Tortuga y comida tradicional, sin prisas y con la comunidad.</p></div>
+<div class="card" data-c="naturaleza innovacion"><h3>📲 Zacatepec Conecta</h3><div class="meta">App turística · Cerro de la Tortuga e ingenio</div><p>Mapas, audioguías, realidad aumentada y códigos QR para recorrer el territorio.</p></div>
+<div class="card" data-c="naturaleza innovacion"><h3>💻 Work &amp; Wellness Zacatepec</h3><div class="meta">3 a 7 días · Nómadas digitales</div><p>Hospedaje local, coworking, yoga o meditación, Cerro de la Tortuga y tiempo en balnearios.</p></div>
+</div>
+</div></section>
+
+<section id="servicios"><div class="in">
+<span class="etq">06 · PLANEA TU VISITA</span><h2>Servicios para el visitante</h2>
+<div class="grid">
+<div class="card"><h3>🛏️ Hospedaje</h3><ul><li>Hotel María Félix</li><li>Motel Deseo</li></ul></div>
+<div class="card"><h3>🍽️ Alimentación</h3><ul><li>Rincón de Zapata</li><li>El Buen Sazón</li></ul></div>
+<div class="card"><h3>🚌 Transporte</h3><ul><li>Terminal Pullman Zacatepec</li><li>Sitios de taxis</li><li>Aeropuerto Internacional de Cuernavaca</li></ul></div>
+<div class="card"><h3>🛍️ Otros</h3><ul><li>Correos de México</li><li>Comercios locales</li></ul></div>
+</div>
+</div></section>
+
+<section id="sostenible"><div class="in">
+<span class="etq">07 · NUESTRA PROPUESTA</span><h2>Turismo sostenible e inteligente</h2>
+<p class="sub">Identidad cultural, cuidado ambiental y tecnología para una visita cómoda, segura y memorable.</p>
+<div class="tags">
+<span class="tag">📱 Códigos QR y mapas interactivos</span>
+<span class="tag">🤖 Asistente digital</span>
+<span class="tag">🥽 Realidad aumentada</span>
+<span class="tag">♻️ Reciclaje y riego eficiente</span>
+<span class="tag">🌱 Consumo local</span>
+<span class="tag">📝 Encuesta post-visita</span>
+</div>
+</div></section>
+
+<footer>
+<img src="logo-uaem.png" alt="UAEM" onerror="this.remove()">
+<h3>Universidad Autónoma del Estado de Morelos</h3>
+<p class="carrera">Escuela de Turismo — Licenciatura en Turismo</p>
+<ul>
+<li>Tonatiuh Baranda Martiñon</li>
+<li>Rogelio Banus Torres Figueroa</li>
+<li>Benny Manuel Castro Hernández</li>
+</ul>
+</footer>
+
+<script>
+const bs=document.querySelectorAll('#f button'),cs=document.querySelectorAll('#experiencias .card');
+bs.forEach(b=>b.onclick=()=>{
+bs.forEach(x=>x.classList.remove('on'));b.classList.add('on');
+cs.forEach(c=>c.style.display=(b.dataset.c==='todas'||c.dataset.c.includes(b.dataset.c))?'':'none');
+});
+</script>
+</body>
+</html>
